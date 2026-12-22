@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "PGNFerry",
+  "version": "0.1.0",
+  "description": "Ferry your finished Chess.com game into your Lichess study in one click.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "pgnferry@khanalizadeh.github.io",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": ["authenticationInfo", "websiteContent"]
+      }
+    }
+  },
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["https://lichess.org/*"],
+  "action": { "default_title": "Export finished game to Lichess" },
+  "background": { "scripts": ["background.js"] },
+  "options_ui": { "page": "options.html", "open_in_tab": true }
+}

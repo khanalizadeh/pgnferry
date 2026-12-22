@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>PGNFerry Settings</title>
+  <style>
+    body { font: 16px system-ui; max-width: 34rem; margin: 3rem auto; padding: 0 1rem; }
+    label { display: block; margin-top: 1rem; }
+    input { box-sizing: border-box; display: block; width: 100%; padding: 0.5rem; }
+    button { margin-top: 1rem; padding: 0.5rem 1rem; }
+  </style>
+</head>
+<body>
+  <h1>PGNFerry</h1>
+  <form>
+    <label>Lichess study URL (optional) <input id="study" type="url"></label>
+    <p>Leave the URL blank to create a study on your first export.</p>
+    <label>Existing study name (optional) <input id="study-name" maxlength="100"></label>
+    <label>Visibility for new studies
+      <select id="visibility">
+        <option value="private">Private</option>
+        <option value="unlisted">Unlisted</option>
+      </select>
+    </label>
+    <label>Lichess API token <input id="token" type="password" autocomplete="off" required></label>
+    <p>Use a <a href="https://lichess.org/account/oauth/token/create">personal API token</a> with study write permission. Add study read permission to look up an existing study's name automatically.</p>
+    <button>Save settings</button>
+    <p id="status" role="status"></p>
+  </form>
+  <script src="options.js"></script>
+</body>
+</html>
