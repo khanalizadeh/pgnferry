@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "PGNFerry",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Ferry your finished Chess.com game into your Lichess study in one click.",
   "browser_specific_settings": {
     "gecko": {
